@@ -143,7 +143,7 @@ I've already learned five frameworks on camera. A new internal framework with qu
 
 ### 11. I contribute upward
 
-I share my work in public: the LLD repo, the HLD repo, 150+ advanced algorithms. Hiring me means getting someone who leaves the code and the people around them better than they found them.
+I share my work in public: the LLD repo, the HLD repo, 197 algorithms (150 advanced and 47 extreme). Hiring me means getting someone who leaves the code and the people around them better than they found them.
 
 ### 12. The duck approves
 
@@ -372,14 +372,14 @@ Design and algorithms, out loud. Every repository below is explained on YouTube,
 |:--|:--|:--|
 | **[50 LLD Problems Solved](https://github.com/Manu577228/50-LLD-Problems-Solved)** | 50 low-level design problems, each explained on YouTube | Java, Python |
 | **[Important HLD Problems](https://github.com/Manu577228/Important-HLD-Problems)** | 10 system design classics: WhatsApp, Uber, TinyURL, Dream11, LeetCode, Teams, Domino's, Big Bazaar, Zomato, Docker | Design docs |
-| **[CP Core Algorithms 150](https://github.com/Manu577228/CP-Core-Algorithms-150)** | 150 advanced algorithms plus 25+ extreme algorithms on niche topics | Java, Python |
+| **[CP Core Algorithms 150](https://github.com/Manu577228/CP-Core-Algorithms-150)** | 197 algorithms: 150 advanced and 47 extreme ones on niche topics | Java, Python |
 
 ### Interview-readiness checklist
 
 - [x] Low-level design (50 solved problems, explained in two languages)
 - [x] High-level design (10 real-world systems, explained)
 - [x] Data structures and algorithms (800+ LeetCode problems)
-- [x] Competitive programming (150 advanced algorithms and counting)
+- [x] Competitive programming (197 algorithms, 150 advanced and 47 extreme, and counting)
 - [x] Explaining my thinking out loud (1.9K+ videos of evidence)
 - [x] Staying calm when the interviewer says "now, optimize it"
 - [ ] Knowing what you'll ask me about. (Tell me. I'll prep.)
