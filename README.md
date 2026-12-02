@@ -22,6 +22,7 @@
 [Why Me](#why-hire-me-the-formal-argument-with-jokes) &nbsp;·&nbsp;
 [Journey](#the-journey-told-as-a-boss-fight) &nbsp;·&nbsp;
 [Projects](#built-and-broken) &nbsp;·&nbsp;
+[Project Library](#engineering-project-library) &nbsp;·&nbsp;
 [Toolkit](#toolkit) &nbsp;·&nbsp;
 [LeetCode](#leetcode) &nbsp;·&nbsp;
 [Open Source](#open-source) &nbsp;·&nbsp;
@@ -32,7 +33,34 @@
 </div>
 
 
-> 📂 **Engineering project library — 369 public projects across 15 categories.** [Recruiter shortlist, hiring-manager technical index, and YouTube-style projects](projects/README.md).
+## Engineering Project Library
+
+**369 public projects · 15 categories**
+
+[Recruiter shortlist](projects/README.md#for-recruiters--start-here) · [Full project index](projects/README.md) · [YouTube and learning projects](projects/README.md#for-learners-and-youtube-viewers)
+
+<details>
+<summary>Browse all 15 categories</summary>
+
+| Category | Repositories |
+|:--|--:|
+| [Flagship engineering projects](projects/01-flagship/README.md) | 6 |
+| [System design & design patterns](projects/03-system-design/README.md) | 9 |
+| [DSA & competitive programming](projects/04-algorithms/README.md) | 23 |
+| [Backend, APIs & databases](projects/05-backend/README.md) | 5 |
+| [Full-stack applications](projects/02-full-stack/README.md) | 24 |
+| [Java & Python applications](projects/06-java-python/README.md) | 13 |
+| [AI & generative AI experiments](projects/10-ai/README.md) | 9 |
+| [React, Next.js & Redux](projects/07-react-next/README.md) | 46 |
+| [Angular & Vue](projects/08-angular-vue/README.md) | 19 |
+| [Mobile & React Native](projects/09-mobile/README.md) | 4 |
+| [Assessments, portfolios & other work](projects/15-assessments-portfolio/README.md) | 29 |
+| [YouTube-style mini projects & JavaScript](projects/11-youtube-mini/README.md) | 106 |
+| [Games & interactive challenges](projects/12-games/README.md) | 21 |
+| [UI design, clones & CSS](projects/13-ui-clones/README.md) | 31 |
+| [Courses, tutorials & references](projects/14-learning/README.md) | 24 |
+
+</details>
 
 
 ---
