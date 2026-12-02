@@ -1,0 +1,30 @@
+# Full-stack applications
+
+[← All project categories](../README.md) · [GitHub profile](https://github.com/Manu577228)
+
+**24 repositories** · Original source repositories and history are preserved.
+
+- [Fullstack-1-series-2-Employee-Management-System](https://github.com/Manu577228/Fullstack-1-series-2-Employee-Management-System)
+- [FullStack-10-series-2-MEAN-Task-Management-App](https://github.com/Manu577228/FullStack-10-series-2-MEAN-Task-Management-App)
+- [FullStack-11-series-2-MERN-Event-Planning-Website](https://github.com/Manu577228/FullStack-11-series-2-MERN-Event-Planning-Website)
+- [FullStack-12-series-2-Invoice-Processing-System-React-Springboot](https://github.com/Manu577228/FullStack-12-series-2-Invoice-Processing-System-React-Springboot)
+- [FullStack-13-series-2-MERN-Google-Docs-Clone](https://github.com/Manu577228/FullStack-13-series-2-MERN-Google-Docs-Clone)
+- [FullStack-14-series-2-MERN-TODO-LIST-APP](https://github.com/Manu577228/FullStack-14-series-2-MERN-TODO-LIST-APP)
+- [FullStack-15-series-2-MERN-Task-Management-App](https://github.com/Manu577228/FullStack-15-series-2-MERN-Task-Management-App)
+- [Fullstack-16-series-2-SpringBoot-Angular17-Bharadwaj-Cricket-Info](https://github.com/Manu577228/Fullstack-16-series-2-SpringBoot-Angular17-Bharadwaj-Cricket-Info)
+- [FullStack-17-series-2-Google-Meet-Clone](https://github.com/Manu577228/FullStack-17-series-2-Google-Meet-Clone)
+- [FullStack-19-series-2-MERN-Inshorts-Clone](https://github.com/Manu577228/FullStack-19-series-2-MERN-Inshorts-Clone)
+- [Fullstack-2-series-2-NodeJS-ExpressJS-Bookstore-CRUD-Project](https://github.com/Manu577228/Fullstack-2-series-2-NodeJS-ExpressJS-Bookstore-CRUD-Project)
+- [FullStack-20-series-2-MERN-Gmail-Clone](https://github.com/Manu577228/FullStack-20-series-2-MERN-Gmail-Clone)
+- [FullStack-28-Todo-App](https://github.com/Manu577228/FullStack-28-Todo-App)
+- [Fullstack-3-series-2-MERN-Login-Register-App](https://github.com/Manu577228/Fullstack-3-series-2-MERN-Login-Register-App)
+- [Fullstack-4-series-2-ECommerce-App](https://github.com/Manu577228/Fullstack-4-series-2-ECommerce-App)
+- [Fullstack-5-series-2-React-SpringBoot-Student-Details-App](https://github.com/Manu577228/Fullstack-5-series-2-React-SpringBoot-Student-Details-App)
+- [Fullstack-6-series-2-MERN-Recipe-App](https://github.com/Manu577228/Fullstack-6-series-2-MERN-Recipe-App)
+- [FullStack-7-series-2-MERN-Bharadwaj-GPT](https://github.com/Manu577228/FullStack-7-series-2-MERN-Bharadwaj-GPT)
+- [FullStack-8-series-2-Next-JS-Mongo-DB-CRUD-App](https://github.com/Manu577228/FullStack-8-series-2-Next-JS-Mongo-DB-CRUD-App)
+- [Fullstack-9-series-2-React-Chat-App-Microsoft-Teams](https://github.com/Manu577228/Fullstack-9-series-2-React-Chat-App-Microsoft-Teams)
+- [HydroGrid](https://github.com/Manu577228/HydroGrid)
+- [IntelliCart](https://github.com/Manu577228/IntelliCart)
+- [MahaShivaratri-FullStack-26-Vote-Polling-System](https://github.com/Manu577228/MahaShivaratri-FullStack-26-Vote-Polling-System)
+- [MERN-Stack-Projects](https://github.com/Manu577228/MERN-Stack-Projects)
