@@ -31,6 +31,10 @@
 
 </div>
 
+
+> 📂 **Looking for a particular project?** Explore the **[organized project directory](PROJECT-DIRECTORY.md)** — 99 repositories grouped into full-stack, backend, frontend, mobile, DSA, learning, assignments and portfolios.
+
+
 ---
 
 ## Recruiter Fast Lane
