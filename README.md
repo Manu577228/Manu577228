@@ -32,7 +32,7 @@
 </div>
 
 
-> 📂 **Looking for a particular project?** Explore the **[organized project directory](PROJECT-DIRECTORY.md)** — 99 repositories grouped into full-stack, backend, frontend, mobile, DSA, learning, assignments and portfolios.
+> 📂 **Engineering project library — 369 public projects across 15 categories.** [Recruiter shortlist, hiring-manager technical index, and YouTube-style projects](projects/README.md).
 
 
 ---
