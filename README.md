@@ -1,542 +1,74 @@
-<div align="center">
-
 # Manu Bharadwaj
 
-### Full-Stack Engineer. LeetCode Best Global Rank 41. Teacher of 1.9K+ videos.
-### Also known as: *the candidate your hiring manager will pretend they found on their own.*
+**Software Engineer | Full-stack & backend engineering | Java, Python, TypeScript**
 
-<a href="https://github.com/Manu577228"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=A5B4FC&center=true&vCenter=true&width=760&lines=I+build+full-stack+systems.;I+load-test+them+until+they+beg+for+mercy.;I+solve+problems+at+LeetCode+Global+Rank+41.;Then+I+explain+them+on+YouTube.+1.9K%2B+times.;Your+backlog+is+scared.+Good." alt="Typing animation"/></a>
+I build and document end-to-end systems, with a focus on API design, data structures, distributed workflows, security and deployment.
 
-<br/>
+[Portfolio](https://manu-bharadwaj-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/manu-bharadwaj-3507a345) · [LeetCode](https://leetcode.com/u/mbbn/) · [YouTube](https://www.youtube.com/@code-with-Bharadwaj) · [Contact](mailto:bnmanubharadwaj@gmail.com)
 
-[![Email](https://img.shields.io/badge/Hire_Me-bnmanubharadwaj%40gmail.com-14182a?style=for-the-badge&logo=gmail&logoColor=c4b5fd)](mailto:bnmanubharadwaj@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-14182a?style=for-the-badge&logo=linkedin&logoColor=67e8f9)](https://www.linkedin.com/in/manu-bharadwaj-3507a345)
-[![Portfolio](https://img.shields.io/badge/Portfolio-14182a?style=for-the-badge&logo=vercel&logoColor=f9a8d4)](https://manu-bharadwaj-portfolio.vercel.app)
-[![YouTube](https://img.shields.io/badge/YouTube-14182a?style=for-the-badge&logo=youtube&logoColor=fda4af)](https://www.youtube.com/@code-with-Bharadwaj)
-[![LeetCode](https://img.shields.io/badge/LeetCode-14182a?style=for-the-badge&logo=leetcode&logoColor=fcd34d)](https://leetcode.com/u/mbbn/)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-14182a?style=for-the-badge&logo=geeksforgeeks&logoColor=6ee7b7)](https://www.geeksforgeeks.org/profile/bnmanubharadwaj)
+## Featured engineering projects
 
-<br/>
+| Project | Engineering focus | Explore |
+| --- | --- | --- |
+| **HydroGrid** | Disaster-response simulation; offline SOS, dispatch policies, geographic routing, PostGIS, Spring Boot and React/TypeScript. | [Source & evidence](https://github.com/Manu577228/HydroGrid) · [Demo](https://hydrogrid-response.vercel.app/) |
+| **IntelliCart** | Household commerce; pantry intelligence, meal planning, shopping optimization, consent-driven workflows, Java 21, Spring Boot and React. | [Source & architecture](https://github.com/Manu577228/IntelliCart) · [Demo](https://intellicart-rho.vercel.app/) |
+| **Expense Splitter** | Event-driven Django REST and React application; transactional outbox, Kafka, idempotent consumer, PostgreSQL and JWT/RBAC. | [Source & architecture](https://github.com/Manu577228/FullStack-21-Expense-Splitter-Fractal) · [Demo](https://manu-bharadwaj-expense-splitter.vercel.app/) |
+| **Bharadwaj.ly** | URL shortener; Spring Boot, PostgreSQL, JWT, Docker and k6 performance testing. | [Source & benchmarks](https://github.com/Manu577228/FullStack-27-Bharadwaj.ly) |
+| **Interactive engineering portfolio** | React project explorer, voice-guided experience and recruiter evidence deck. | [Source](https://github.com/Manu577228/My-Current-Portfolio) · [Demo](https://manu-bharadwaj-portfolio.vercel.app/) |
+| **50 LLD problems** | Java and Python implementations, object-oriented design, design patterns and video walkthroughs. | [Study repository](https://github.com/Manu577228/50-LLD-Problems-Solved) |
 
-[Recruiter Fast Lane](#recruiter-fast-lane) &nbsp;·&nbsp;
-[Why Me](#why-hire-me-the-formal-argument-with-jokes) &nbsp;·&nbsp;
-[Journey](#the-journey-told-as-a-boss-fight) &nbsp;·&nbsp;
-[Projects](#built-and-broken) &nbsp;·&nbsp;
-[Toolkit](#toolkit) &nbsp;·&nbsp;
-[LeetCode](#leetcode) &nbsp;·&nbsp;
-[Open Source](#open-source) &nbsp;·&nbsp;
-[YouTube](#youtube) &nbsp;·&nbsp;
-[FAQ](#recruiter-faq) &nbsp;·&nbsp;
-[Contact](#contact)
+HydroGrid's rescue scenarios and IntelliCart's public commerce demo are synthetic. IntelliCart's hosted Swiggy authorization and production integration remain pending. Free-tier backend cold starts can affect demo responsiveness.
 
-</div>
+## Recent AI applications
 
----
+| Project | Focus |
+| --- | --- |
+| [AI Text Generator](https://github.com/Manu577228/Vanilla-JS-AI-Random-Text-Generator) | Vanilla JS, Node.js, Vercel Functions, Gemini and server-side credentials |
+| [AI Image Analysis](https://github.com/Manu577228/Vanilla-JS-AI-Image-Analysis-Tool) | Image uploads, MIME validation, Node.js and Gemini multimodal requests |
+| [AI Story Generator](https://github.com/Manu577228/FullStack-23-AI-Story-Generator-Tool) | Full-stack AI storytelling |
+| [BharadwajAI ChatBot](https://github.com/Manu577228/FullStack-22-BharadwajAI-ChatBot) | Full-stack conversational application |
 
-## Recruiter Fast Lane
+Gemini-backed demos depend on upstream availability and API quota.
 
-> **Short on time? Same. Here is the entire pitch in one table. Everything below is the director's cut.**
+## Engineering background
 
-| What you need | What you get |
-|:--|:--|
-| **Role fit** | SDE-1 / SDE-2 / Software Engineer, full-stack or backend, at product companies |
-| **Experience** | 2.5 years of enterprise React and full-stack engineering |
-| **Problem solving** | LeetCode **Best Global Rank 41**, **800+ problems solved**, mostly in Java |
-| **Stacks** | React, TypeScript, Next.js, Spring Boot, Django, FastAPI, Node.js, PostgreSQL |
-| **System design** | 50 LLD problems and 10 HLD problems, solved **and** explained on YouTube |
-| **Communication** | 3K+ subscribers, 1.9K+ videos. I explain hard things for a living (unpaid, but still) |
-| **Shipping** | 30 full-stack projects, deployed on live infrastructure, tested with k6 |
-| **Reliability** | 0% failures at 200 concurrent users. Yes, I measured it |
-| **Availability** | Open to offers. Responds to emails faster than CI finishes |
+- Enterprise frontend and full-stack work, including React, TypeScript, micro frontends, testing and CI/CD.
+- Fractal Analytics full-stack engineering internship: Expense Splitter.
+- LeetCode best global rank 41; 800+ problems solved and 1.9K+ educational videos, as reported in my existing profile.
 
-```text
-$ hire --candidate "Manu Bharadwaj" --priority urgent
-Checking requirements.................... PASS
-Checking problem-solving ability......... PASS (Rank 41)
-Checking communication................... PASS (1.9K+ videos, receipts included)
-Checking "works well under load"......... PASS (k6 agrees)
-Checking team fit........................ PASS (will bring opinions about naming conventions)
-Result: OFFER RECOMMENDED. Please escalate to someone with budget approval.
-```
+## Technical toolkit
 
----
+| Area | Technologies |
+| --- | --- |
+| Languages | Java, Python, JavaScript, TypeScript, SQL |
+| Backend | Spring Boot, Django REST Framework, FastAPI, Node.js, Express |
+| Frontend | React, Next.js, Angular, Redux, Tailwind CSS, Material UI |
+| Data and messaging | PostgreSQL, PostGIS, MySQL, MongoDB, Apache Kafka |
+| Delivery and testing | Docker, GitHub Actions, Jenkins, Vercel, Render, Neon, k6, Jest |
 
-## About
+## System design and algorithms
 
-Hello. I'm Manu, a full-stack engineer with a **soft spot for hard problems** and a **medical-grade inability to learn something quietly**. Whenever I figure out how something works, I immediately explain it on camera. Sometimes to an audience. Sometimes to a rubber duck. The duck has stopped asking questions, which I choose to interpret as understanding.
+| Area | Repositories |
+| --- | --- |
+| Low-level design | [50 LLD problems](https://github.com/Manu577228/50-LLD-Problems-Solved) · [Additional LLD](https://github.com/Manu577228/Important-LLD-Problems-2) |
+| High-level design | [HLD problems](https://github.com/Manu577228/Important-HLD-Problems) |
+| Competitive programming | [150 core algorithms](https://github.com/Manu577228/CP-Core-Algorithms-150) |
+| Advanced Java algorithms | [Graphs](https://github.com/Manu577228/Advanced-Graph-Algorithms-Java) · [Dynamic graphs](https://github.com/Manu577228/Dynamic-Graph-Systems-Algorithms-Java) · [Trees](https://github.com/Manu577228/Advanced-Tree-Based-Algorithms-Java) · [Strings](https://github.com/Manu577228/Advanced-String-Algorithms-Java) · [Number theory](https://github.com/Manu577228/Advanced-Number-Theory-Algorithms-Java) · [DP](https://github.com/Manu577228/Advanced-Dp-Algorithms) |
 
-This page is **not a resume**. The resume is a well-behaved PDF that sits quietly and lists facts. This is the version of me that tells you what I actually enjoy, what I have actually built, and why your next sprint planning would be better with me in it.
+## More projects and learning
 
-```java
-public class Manu implements Engineer, Teacher, ReliablyOverPrepared {
+| Category | Selected repositories |
+| --- | --- |
+| Backend & authentication | [MrAuthy](https://github.com/Manu577228/FullStack-25-MrAuthy) · [Invoice processing](https://github.com/Manu577228/FullStack-12-series-2-Invoice-Processing-System-React-Springboot) · [Kafka + Spring Boot](https://github.com/Manu577228/Apache-Kafka-With-Springboot-Full-Course) |
+| Full-stack products | [E-commerce](https://github.com/Manu577228/Fullstack-4-series-2-ECommerce-App) · [Recipe app](https://github.com/Manu577228/Fullstack-6-series-2-MERN-Recipe-App) · [ChatterBox](https://github.com/Manu577228/FullStack-29-ChatterBox) |
+| Frontend | [Movie app](https://github.com/Manu577228/React-Movie-App) · [Dashboard](https://github.com/Manu577228/React-Bharadwaj-Dashboard) · [Crypto details](https://github.com/Manu577228/React-crypto-coin-Details) · [Image editor](https://github.com/Manu577228/Vanilla-JS-Image-Editor-App) |
+| Mobile | [Food delivery](https://github.com/Manu577228/Food-Delivery-App-Native) · [Quiz app](https://github.com/Manu577228/Quiz-ReactNative-App) |
+| Learning | [Java](https://github.com/Manu577228/Java-course) · [FastAPI](https://github.com/Manu577228/Fast-API-Course-With-CRUD) · [MySQL](https://github.com/Manu577228/MYSQL-COURSE) |
 
-    String  role          = "Full-Stack Engineer";
-    String  frontend      = "React, TypeScript, Next.js, Micro Frontends";
-    String  backend       = "Spring Boot, Django, FastAPI, Node.js";
-    String  databases     = "PostgreSQL, MySQL, MS SQL, MongoDB";
-    String  leetcode      = "Best Global Rank 41, 800+ solved";
-    String  youtube       = "3K+ subscribers, 1.9K+ videos";
-    int     fullStackProjects = 30;
-    int     failuresAt200Users = 0;
-    boolean loadTestsEverything = true;
-    boolean worksOnMyMachine    = false;   // it works on Render's machine, which is better
-
-    public void today() {
-        build();
-        breakItWithK6();   // k6 does the honest part
-        fix();
-        writeItDown();
-        teachItOnYouTube();   // the best code review there is
-    }
-
-    public Offer hire(Company you) {
-        return you.getCulture().isGood() ? Offer.ACCEPTED_ENTHUSIASTICALLY : Offer.NEGOTIATE_POLITELY;
-    }
-}
-```
-
----
-
-## Why Hire Me: The Formal Argument (With Jokes)
-
-I have prepared twelve reasons. Eleven are serious. One is about the duck. You can guess which.
-
-### 1. I solve problems at an uncomfortable level
-
-LeetCode **Best Global Rank 41**. Not "top 10%". Not "top 1%". A **number you can count on your fingers if you borrow a few extra hands**. Over **800 problems** solved, with Java as the main weapon, which means the data-structures round at your company will feel like a warm-up for me, not a trial by fire.
-
-### 2. I don't just solve it. I can *teach* it.
-
-Interviews, design reviews and onboarding all reward one rare skill: explaining a hard thing so a normal human understands it. I have **1.9K+ videos** of practice. If a junior teammate is stuck, I won't send them a link. I'll walk them through it.
-
-### 3. I think in systems, not just in functions
-
-**50 low-level design problems** in Java and Python. **10 high-level design problems** on systems like WhatsApp, Uber, TinyURL, Dream11 and Zomato. All public. All explained. Your design review is not going to be my first time seeing the problem.
-
-### 4. I ship, and then I try to destroy what I shipped
-
-Most people say "it works." I say "it works, and here is the p95 under a 200-user stress ramp." Both of my flagship projects are deployed live and load-tested with k6, and the numbers are on this page. If something saturates, I find where, write it down, and do not hide it in a footnote.
-
-### 5. I'm full-stack on purpose, not by accident
-
-I started as a React-heavy engineer in enterprise environments, then **deliberately** moved to full-stack: Spring Boot, Django, Node, Postgres, JWT, RBAC, Docker, cloud deployment. I did it by building and shipping, not by adding words to a resume.
-
-### 6. Enterprise-tested
-
-React work for large engagements with **Dell EMC, Intuit (QuickBooks) and JPMorgan Chase**, a Micro Frontend architecture, Jest and Enzyme tests, and a JavaScript-to-TypeScript migration. Then **Allstate India** for dashboard work and CI/CD tooling. I know what a real codebase feels like: old, large, and full of decisions that made sense on a Tuesday in 2017.
-
-### 7. I read the docs. Voluntarily.
-
-Not a joke. Mostly.
-
-### 8. I document like someone will actually read it
-
-Every serious project has a README, a deployment story, environment variable discipline (zero hardcoded secrets), and the occasional dry joke that survives code review.
-
-### 9. I treat failure as data
-
-Free tier slow? Good, now I know the saturation point. Test fails? Now I know where to look. I don't panic at red. I read it.
-
-### 10. I'm cheap to onboard
-
-I've already learned five frameworks on camera. A new internal framework with questionable documentation is, frankly, a Tuesday.
-
-### 11. I contribute upward
-
-I share my work in public: the LLD repo, the HLD repo, 197 algorithms (150 advanced and 47 extreme). Hiring me means getting someone who leaves the code and the people around them better than they found them.
-
-### 12. The duck approves
-
-He has been silent through every pull request. Highest possible rating.
-
----
-
-## The Journey, Told as a Boss Fight
-
-```mermaid
-timeline
-    title Manu Bharadwaj, level by level
-    2021 : Fidelitus Corp : Joined as an intern, converted to full-time in one month
-    2021-22 : TechChef's Software : Dell EMC, Intuit, JPMC client work
-    2022-23 : Allstate India : DRROP dashboards, MS SQL, Jenkins
-    2023-25 : Independent : Full-stack depth, Java and Python projects, LeetCode, YouTube
-    2025 : Fractal Analytics : Full Stack Engineering Intern, Expense Splitter shipped
-    2026 : Now : URL Shortener, open source, hunting for the right team
-```
-
-| | Level | What happened | What it taught me |
-|:--:|:--|:--|:--|
-| **01** | **The Tutorial Level** | Fidelitus Corp, Jan 2021. Joined as an intern, converted to a full-time Executive IT role after **one month**. Built an internal authentication system and turned designs into real React interfaces. | Convert the intern in one month and you learn fast or you learn faster. |
-| **02** | **The Client Gauntlet** | TechChef's Software. Consultant for **Dell EMC**, **Intuit (QuickBooks)** and **JPMorgan Chase**. React in a Micro Frontend architecture, Context API and Hooks, Jest and Enzyme, JavaScript-to-TypeScript migration, Confluence and Jira discipline. | Three clients, three codebases, zero tolerance for "I'll figure it out later". |
-| **03** | **The Enterprise Dungeon** | Allstate India. React, HTML and CSS for the dashboard of **DRROP** (Data Registration Registry and Orchestration Processor). MS SQL queries, Jenkins CI/CD setup, and input in MOM discussions on React changes. | Real pipelines, real stakeholders, and how a big organization ships. |
-| **04** | **The Deep End** | Mar 2023 onward, independent. I decided to stop being frontend-heavy and go properly full-stack. Personal projects in Java and Python, LeetCode in Java, and **every lesson turned into a YouTube video**. Built **30 full-stack projects** across React, Next.js, Spring Boot, Django, MERN and MEAN. | Going deep beats going wide. Then going wide again, on purpose. |
-| **05** | **The Real Deployment** | Full Stack Engineering Intern at **Fractal Analytics**, Jul to Oct 2025. Asked to design, build and deploy **one** full-stack app end to end. I delivered Expense Splitter: 13 REST endpoints, JWT with RBAC, three cloud services, and a stress test that never blinked. | One app, done properly, is worth more than five done loosely. |
-| **06** | **The Final Boss (You)** | A product team that cares about engineering quality and wants someone who solves hard problems, teaches the people next to them and ships things that stay up. | Looking for you. |
-
-> **Note to recruiters about "career gaps":** The period between March 2023 and July 2025 was not a gap. It was a deliberate engineering sabbatical spent moving from frontend-heavy to full-stack, building personal projects in Java and Python, grinding LeetCode, and making 1.9K+ videos. Some people do a masters. I did a public, self-directed, very loud one.
-
----
-
-## Built and Broken
-
-I build things. Then I try to break them with **k6**. The numbers below come from **live deployments**, not localhost. Localhost is a lie told by laptops.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Expense Splitter
-*Because "I'll pay you back" needs a database.*
-
-`React 19` `Django REST` `PostgreSQL` `JWT` `RBAC` `Material UI` `k6`
-
-Built during my **Fractal Analytics** internship. Deployed across **Vercel, Render and Neon**.
-
-- **13 REST endpoints**: 9 for groups, members, expenses and summaries, and 4 for auth
-- **Two split modes** (equal and custom) with server-side validation: at least 2 members, valid membership, full coverage, amounts within INR 0.01
-- **JWT** (SimpleJWT login, registration, refresh) and **RBAC** on every route
-- **Four views**: dashboard, expense form, expense list, balance summary
-- Responsive **Material UI** frontend
-
-</td>
-<td width="50%" valign="top">
-
-### Bharadwaj.ly
-*A URL shortener with opinions.*
-
-`Spring Boot` `React + Vite` `PostgreSQL` `JWT` `Docker` `Tailwind` `k6`
-
-Deployed across **Vercel, Render and Neon**.
-
-- **Controller, Service, Repository** layering with Spring Data JPA and Hibernate
-- Stateless **JWT** through a custom Spring Security filter, role claim, **48-hour expiry**
-- **Dockerized**, 7 environment variables, **zero hardcoded secrets**, CORS locked to one origin
-- 8-character short codes and public **HTTP 302** redirects
-- A **k6 script** with 5 profiles, a 90/10 redirect-to-list mix, free-tier warm-up and p95 and error-rate thresholds
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>Show me the load tests (recruiters, this is the good part)</b></summary>
-
-<br/>
-
-### Expense Splitter
-
-| Test | Setup | Result |
-|:--|:--|:--|
-| **Load** | 5 min, 50 concurrent users, 5 read endpoints | **41,127** requests, **0%** failures, **137 req/s**, **17 ms** average, **48 ms** p95 |
-| **Stress** | 6 min, ramp to 200 users (+300%) | **101,002** requests, **0%** failures, throughput up **105%** to **280 req/s**, p95 **427 ms** against a 500 ms target |
-
-**Verdict:** gradual degradation under pressure, never failure. Like a good friend at a dinner bill: gets a bit slower, never leaves.
-
-### Bharadwaj.ly
-
-Live on the Render **free tier**, tested from India, 3 runs, about 9 minutes.
-
-| Metric | Result |
-|:--|:--|
-| Requests | **6,329** at **99.95%** success |
-| Checks | **12,013 of 12,013** passed, including all **5,693** redirects returning 3xx with a Location header |
-| Saturation | From 20 to 50 users, throughput rose **63%** while p95 rose **158%** (**2.71 s** at 50 users), with **0 errors** |
-| Slowest endpoint | List-links p95 went from 0.95 s to 3.44 s |
-
-**Verdict:** I found the saturation point and wrote it down instead of hiding it. The free tier politely asked for a break. It never crashed. Most engineers publish the good numbers. I publish the numbers.
-
-</details>
-
-```mermaid
-flowchart LR
-    A[Idea] --> B[Build]
-    B --> C[Deploy on real infra]
-    C --> D[Break it with k6]
-    D --> E{Did it survive?}
-    E -- Yes --> F[Write it down]
-    E -- No --> G[Find the bottleneck]
-    G --> B
-    F --> H[Teach it on YouTube]
-    H --> A
-```
-
-### And 30 full-stack projects in total
-
-JWT and OTP authentication (**MrAuthy**), an **E-Shop with Stripe payments**, AI apps and more, across React, Next.js, Spring Boot, Django, MERN and MEAN, with Angular in personal projects. The **12 best** live on my [portfolio](https://manu-bharadwaj-portfolio.vercel.app). The other 18 sit on GitHub, quietly judging me.
-
-### Frontend projects, with live demos
-
-| Project | Stack | What it does |
-|:--|:--|:--|
-| **Bharadwaj Movies** | React, Redux, Vite, TMDB API | Movie browsing app on Vercel. **Trie** for fast prefix search, **LRU cache** for search results and movie details to cut API calls. Yes, I put a data structure in a movie app. Of course I did. |
-| **Crypto Coin Details** | React, React Router, Axios, CoinGecko API | Top-50 coin market table with per-coin detail pages |
-| **Bharadwaj Dashboard** | React, Vite, Tailwind CSS, Tremor | Responsive dark-themed analytics dashboard with charts and tables |
-| **Vanilla JS Image Editor** | HTML, CSS, JavaScript | Browser-based image editor built without frameworks, fully client-side |
-
----
-
-## Toolkit
-
-**Languages**
-&nbsp;![Java](https://img.shields.io/badge/Java-14182a?style=flat-square&logo=openjdk&logoColor=fda4af)
-![Python](https://img.shields.io/badge/Python-14182a?style=flat-square&logo=python&logoColor=fcd34d)
-![JavaScript](https://img.shields.io/badge/JavaScript-14182a?style=flat-square&logo=javascript&logoColor=fcd34d)
-![TypeScript](https://img.shields.io/badge/TypeScript-14182a?style=flat-square&logo=typescript&logoColor=67e8f9)
-![HTML](https://img.shields.io/badge/HTML-14182a?style=flat-square&logo=html5&logoColor=fda4af)
-![CSS](https://img.shields.io/badge/CSS-14182a?style=flat-square&logo=css3&logoColor=67e8f9)
-
-**Frontend**
-&nbsp;![React](https://img.shields.io/badge/React-14182a?style=flat-square&logo=react&logoColor=67e8f9)
-![Redux](https://img.shields.io/badge/Redux-14182a?style=flat-square&logo=redux&logoColor=c4b5fd)
-![Next.js](https://img.shields.io/badge/Next.js-14182a?style=flat-square&logo=nextdotjs&logoColor=white)
-![Micro Frontends](https://img.shields.io/badge/Micro_Frontends-14182a?style=flat-square&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-14182a?style=flat-square&logo=tailwindcss&logoColor=67e8f9)
-![Material UI](https://img.shields.io/badge/Material_UI-14182a?style=flat-square&logo=mui&logoColor=67e8f9)
-![Vite](https://img.shields.io/badge/Vite-14182a?style=flat-square&logo=vite&logoColor=fcd34d)
-![Jest](https://img.shields.io/badge/Jest-14182a?style=flat-square&logo=jest&logoColor=f9a8d4)
-![Enzyme](https://img.shields.io/badge/Enzyme-14182a?style=flat-square&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular_(personal_projects)-14182a?style=flat-square&logo=angular&logoColor=fda4af)
-
-**Backend**
-&nbsp;![Spring Boot](https://img.shields.io/badge/Spring_Boot-14182a?style=flat-square&logo=springboot&logoColor=6ee7b7)
-![Django](https://img.shields.io/badge/Django-14182a?style=flat-square&logo=django&logoColor=6ee7b7)
-![FastAPI](https://img.shields.io/badge/FastAPI-14182a?style=flat-square&logo=fastapi&logoColor=6ee7b7)
-![Node.js](https://img.shields.io/badge/Node.js-14182a?style=flat-square&logo=nodedotjs&logoColor=6ee7b7)
-![Express](https://img.shields.io/badge/Express.js-14182a?style=flat-square&logo=express&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-14182a?style=flat-square&logo=graphql&logoColor=f9a8d4)
-![REST](https://img.shields.io/badge/REST_APIs-14182a?style=flat-square&logoColor=white)
-![Microservices](https://img.shields.io/badge/Microservices-14182a?style=flat-square&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-14182a?style=flat-square&logo=apachekafka&logoColor=white)
-
-**Databases**
-&nbsp;![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14182a?style=flat-square&logo=postgresql&logoColor=67e8f9)
-![MySQL](https://img.shields.io/badge/MySQL-14182a?style=flat-square&logo=mysql&logoColor=67e8f9)
-![MS SQL](https://img.shields.io/badge/MS_SQL-14182a?style=flat-square&logo=microsoftsqlserver&logoColor=fda4af)
-![MongoDB](https://img.shields.io/badge/MongoDB-14182a?style=flat-square&logo=mongodb&logoColor=6ee7b7)
-
-**DevOps and Testing**
-&nbsp;![Docker](https://img.shields.io/badge/Docker-14182a?style=flat-square&logo=docker&logoColor=67e8f9)
-![Jenkins](https://img.shields.io/badge/Jenkins-14182a?style=flat-square&logo=jenkins&logoColor=fda4af)
-![AWS EC2](https://img.shields.io/badge/AWS_EC2-14182a?style=flat-square&logo=amazonwebservices&logoColor=fcd34d)
-![Git](https://img.shields.io/badge/Git-14182a?style=flat-square&logo=git&logoColor=fda4af)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-14182a?style=flat-square&logoColor=white)
-![k6](https://img.shields.io/badge/k6-14182a?style=flat-square&logo=k6&logoColor=c4b5fd)
-
-**Core Concepts**
-&nbsp;![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-14182a?style=flat-square&logoColor=white)
-![LLD](https://img.shields.io/badge/Low--Level_Design-14182a?style=flat-square&logoColor=white)
-![HLD](https://img.shields.io/badge/High--Level_Design-14182a?style=flat-square&logoColor=white)
-![OOP](https://img.shields.io/badge/OOP-14182a?style=flat-square&logoColor=white)
-
-**AI-Assisted Development**
-&nbsp;![ChatGPT](https://img.shields.io/badge/ChatGPT-14182a?style=flat-square&logo=openai&logoColor=6ee7b7)
-![Gemini](https://img.shields.io/badge/Gemini-14182a?style=flat-square&logo=googlegemini&logoColor=c4b5fd)
-![Claude](https://img.shields.io/badge/Claude-14182a?style=flat-square&logo=anthropic&logoColor=fcd34d)
-![Copilot](https://img.shields.io/badge/Copilot-14182a?style=flat-square&logo=githubcopilot&logoColor=white)
-![Pieces](https://img.shields.io/badge/Pieces-14182a?style=flat-square&logoColor=white)
-
-> **Honesty clause:** Angular lives in my personal projects, not in my professional history. If your stack is Angular-first, I'll ramp up fast. If your stack is React, Spring Boot or Django, I'll be productive before the welcome-swag arrives.
-
----
-
-## LeetCode
-
-Two accounts, one slightly obsessive habit. The main account is where Java and Python live. The previous one preserves my JavaScript days.
-
-<table align="center">
-<tr>
-<td align="center"><b>Main</b> · <a href="https://leetcode.com/u/mbbn/">mbbn</a><br/><sub>Java, Python · Best Global Rank 41</sub></td>
-<td align="center"><b>Previous</b> · <a href="https://leetcode.com/u/Manu-Bharadwaj-BN/">Manu-Bharadwaj-BN</a><br/><sub>JavaScript</sub></td>
-</tr>
-<tr>
-<td><a href="https://leetcode.com/u/mbbn/"><img src="https://leetcard.jacoblin.cool/mbbn?theme=dark&ext=contest" width="100%" alt="LeetCode stats for mbbn"/></a></td>
-<td><a href="https://leetcode.com/u/Manu-Bharadwaj-BN/"><img src="https://leetcard.jacoblin.cool/Manu-Bharadwaj-BN?theme=dark&ext=contest" width="100%" alt="LeetCode stats for Manu-Bharadwaj-BN"/></a></td>
-</tr>
-<tr>
-<td><a href="https://leetcode.com/u/mbbn/"><img src="https://leetcard.jacoblin.cool/mbbn?theme=dark&ext=heatmap" width="100%" alt="LeetCode heatmap for mbbn"/></a></td>
-<td><a href="https://leetcode.com/u/Manu-Bharadwaj-BN/"><img src="https://leetcard.jacoblin.cool/Manu-Bharadwaj-BN?theme=dark&ext=heatmap" width="100%" alt="LeetCode heatmap for Manu-Bharadwaj-BN"/></a></td>
-</tr>
-</table>
-
-<p align="center"><sub>Cards refresh automatically after every contest. The green squares are not decorative. They are evidence.</sub></p>
-
-**Translation for recruiters:** the DSA round at your company is, for me, a conversation about things I've already explained to strangers on the internet.
-
----
-
-## Open Source
-
-Design and algorithms, out loud. Every repository below is explained on YouTube, so you can read the code, watch the walkthrough, or do both and pretend it was easy.
-
-| Repository | What's inside | Languages |
-|:--|:--|:--|
-| **[50 LLD Problems Solved](https://github.com/Manu577228/50-LLD-Problems-Solved)** | 50 low-level design problems, each explained on YouTube | Java, Python |
-| **[Important HLD Problems](https://github.com/Manu577228/Important-HLD-Problems)** | 10 system design classics: WhatsApp, Uber, TinyURL, Dream11, LeetCode, Teams, Domino's, Big Bazaar, Zomato, Docker | Design docs |
-| **[CP Core Algorithms 150](https://github.com/Manu577228/CP-Core-Algorithms-150)** | 197 algorithms: 150 advanced and 47 extreme ones on niche topics | Java, Python |
-
-### Interview-readiness checklist
-
-- [x] Low-level design (50 solved problems, explained in two languages)
-- [x] High-level design (10 real-world systems, explained)
-- [x] Data structures and algorithms (800+ LeetCode problems)
-- [x] Competitive programming (197 algorithms, 150 advanced and 47 extreme, and counting)
-- [x] Explaining my thinking out loud (1.9K+ videos of evidence)
-- [x] Staying calm when the interviewer says "now, optimize it"
-- [ ] Knowing what you'll ask me about. (Tell me. I'll prep.)
-
----
-
-## YouTube
-
-[**@code-with-Bharadwaj**](https://www.youtube.com/@code-with-Bharadwaj) is where I explain **DSA, competitive programming, advanced algorithms and system design**, with series in **Java, Python and JavaScript**. That's **3K+ subscribers** and **1.9K+ videos**, and I still can't pick a favorite.
-
-> If I can't explain it simply on camera, I don't understand it yet.
-
-**Why this matters to your team:**
-
-| What the channel proves | How it helps you |
-|:--|:--|
-| Consistency over years, not weekends | I finish what I start, and I keep going when it gets boring |
-| Public accountability for correctness | Every explanation can be checked by thousands of strangers, so I don't hand-wave |
-| Clear technical communication | Design docs, code reviews and onboarding all get better |
-| Willingness to teach | Your juniors get a mentor, your seniors get a colleague who asks good questions |
-
----
-
-## What You Can Expect in My First 90 Days
-
-An honest plan, not a promise to "disrupt synergies."
-
-```mermaid
-gantt
-    title Onboarding, as I see it
-    dateFormat  YYYY-MM-DD
-    axisFormat  Week %W
-    section Days 1-30
-    Read the codebase, docs and past incidents :a1, 2026-01-01, 14d
-    Ship a small, safe, real fix                :a2, after a1, 10d
-    Ask many questions (and write the answers down) :a3, 2026-01-01, 30d
-    section Days 31-60
-    Own a feature end to end                    :b1, 2026-01-31, 30d
-    Add tests where the code is brave           :b2, 2026-01-31, 30d
-    section Days 61-90
-    Improve something nobody asked me to improve :c1, 2026-03-02, 20d
-    Share what I learned with the team          :c2, 2026-03-22, 10d
-```
-
----
-
-## Recruiter FAQ
-
-<details>
-<summary><b>Q: Is this a real profile or a parody?</b></summary>
-
-<br/>
-
-Both. The numbers are real. The jokes are mine. The duck is also real.
-
-</details>
-
-<details>
-<summary><b>Q: Will he work well in a team?</b></summary>
-
-<br/>
-
-I have worked with clients like Dell EMC, Intuit and JPMorgan Chase, joined stand-ups, read documentation in Confluence, tracked work in Jira, and sat through enough MOM discussions to know that "just a quick sync" is never quick. Team fit is not a concern. Meeting fit is questionable.
-
-</details>
-
-<details>
-<summary><b>Q: He has only 2.5 years of experience. Is that enough?</b></summary>
-
-<br/>
-
-For an SDE-1 role, that is exactly the profile: enough production exposure to be useful on day one, and a learning curve that is still very steep. For SDE-2, the case rests on depth rather than years: LeetCode Best Global Rank 41, 60 solved design problems (50 LLD, 10 HLD), two load-tested deployments, and 1.9K+ videos of explaining it all clearly. I solve problems at a level most people reach after much more time, and I publish my work. Level it as you see fit; I'm happy to be interviewed for either.
-
-</details>
-
-<details>
-<summary><b>Q: Why the gap between Allstate and Fractal?</b></summary>
-
-<br/>
-
-It wasn't a gap. It was a planned transition from frontend-heavy to full-stack. I built personal projects in Java and Python, solved LeetCode in Java and created YouTube content. The result is the stack and the public work you see on this page.
-
-</details>
-
-<details>
-<summary><b>Q: What can he not do?</b></summary>
-
-<br/>
-
-Professionally, I haven't used Angular (only personally). I can't share client metrics from earlier service-company work because of NDAs. I also can't promise a bug-free system, only one where I know the limits and have written them down.
-
-</details>
-
-<details>
-<summary><b>Q: What's his biggest weakness?</b></summary>
-
-<br/>
-
-I over-prepare. I once load-tested a URL shortener for fun. Your sprint demo will be calm, and your staging environment will be nervous.
-
-</details>
-
-<details>
-<summary><b>Q: How fast can he start?</b></summary>
-
-<br/>
-
-Email me. I reply quickly. Notice period details are best discussed with a human, not a README.
-
-</details>
-
-<details>
-<summary><b>Q: What does he want in return?</b></summary>
-
-<br/>
-
-A product team with real engineering standards, hard problems, and a fair offer. Free snacks are appreciated but not part of the decision matrix. (They are a tiebreaker.)
-
-</details>
-
----
-
-## Terms and Conditions of Hiring Me
-
-1. You get a full-stack engineer who is strong at algorithms, system design and shipping.
-2. You also get a teammate who explains things without making anyone feel small.
-3. All code will be accompanied by tests, notes or both, and sometimes a joke that survives review.
-4. I reserve the right to ask "what happens at 10x load?" in at least one meeting.
-5. I will not push to main on Friday evening. Fridays are for calm. (The CI pipeline thanks me in advance.)
-6. Warranty: if something I ship fails under load, I will tell you first, with graphs.
-
----
-
-## GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Manu577228&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b0c18" height="170" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manu577228&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b0c18" height="170" alt="Top languages"/>
-</p>
-
----
+[Browse all repositories](https://github.com/Manu577228?tab=repositories) · [Full professional background and earlier project evidence](PROFILE-ARCHIVE.md)
 
 ## Contact
 
-> **Open to Software Engineer, SDE-1 and SDE-2 roles, full-stack or backend, at product companies that care about engineering.**
+Open to software engineering opportunities in backend and full-stack product development.
 
-Send me a problem and I'll send back a solution, a deployment and a load test. If the problem is a bug, I'll also send back a slightly smug commit message.
-
-<div align="center">
-
-**[bnmanubharadwaj@gmail.com](mailto:bnmanubharadwaj@gmail.com)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/manu-bharadwaj-3507a345) &nbsp;·&nbsp; [Portfolio](https://manu-bharadwaj-portfolio.vercel.app) &nbsp;·&nbsp; [YouTube](https://www.youtube.com/@code-with-Bharadwaj) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/mbbn/) &nbsp;·&nbsp; [GeeksforGeeks](https://www.geeksforgeeks.org/profile/bnmanubharadwaj)
-
-<br/>
-
-### If you've scrolled this far, you're either a recruiter who reads everything or a hiring manager who is already drafting the offer.
-### Either way: **let's talk.**
-
-<sub>Fine print: Bachelor of Engineering, Visvesvaraya Technological University, 2018. Subscriber and video counts are rounded down on purpose; they change faster than this file does.</sub>
-
-</div>
+[Email](mailto:bnmanubharadwaj@gmail.com) · [LinkedIn](https://www.linkedin.com/in/manu-bharadwaj-3507a345) · [Portfolio](https://manu-bharadwaj-portfolio.vercel.app/)
