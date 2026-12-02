@@ -2,7 +2,15 @@
 
 [← All project categories](../README.md) · [GitHub profile](https://github.com/Manu577228)
 
-**6 repositories** · Original source repositories and history are preserved.
+## Top three featured projects
+
+- [HydroGrid](https://github.com/Manu577228/HydroGrid)
+- [IntelliCart](https://github.com/Manu577228/IntelliCart)
+- [My-Current-Portfolio](https://github.com/Manu577228/My-Current-Portfolio)
+
+## Additional selected projects
+
+Original source repositories and history are preserved.
 
 - [FullStack-21-Expense-Splitter-Fractal](https://github.com/Manu577228/FullStack-21-Expense-Splitter-Fractal)
 - [FullStack-24-User-Management-System](https://github.com/Manu577228/FullStack-24-User-Management-System)
