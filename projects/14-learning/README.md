@@ -1,0 +1,30 @@
+# Courses, tutorials & references
+
+[← All project categories](../README.md) · [GitHub profile](https://github.com/Manu577228)
+
+**24 repositories** · Original source repositories and history are preserved.
+
+- [Advanced-Python-Important-Concepts](https://github.com/Manu577228/Advanced-Python-Important-Concepts)
+- [Angular-Course-Part-1](https://github.com/Manu577228/Angular-Course-Part-1)
+- [Angular-Course-Part-2](https://github.com/Manu577228/Angular-Course-Part-2)
+- [Angular-Course-Part-3-End-of-course-](https://github.com/Manu577228/Angular-Course-Part-3-End-of-course-)
+- [Apache-Kafka-With-Springboot-Full-Course](https://github.com/Manu577228/Apache-Kafka-With-Springboot-Full-Course)
+- [Express.js-Fundamentals-Practice](https://github.com/Manu577228/Express.js-Fundamentals-Practice)
+- [Fast-API-Course-With-CRUD](https://github.com/Manu577228/Fast-API-Course-With-CRUD)
+- [Java-An-Absolute-Beginner-s-Course](https://github.com/Manu577228/Java-An-Absolute-Beginner-s-Course)
+- [Java-course](https://github.com/Manu577228/Java-course)
+- [Mongo-DB-Course](https://github.com/Manu577228/Mongo-DB-Course)
+- [MYSQL-COURSE](https://github.com/Manu577228/MYSQL-COURSE)
+- [Node-Js-Express-js-Tutorial](https://github.com/Manu577228/Node-Js-Express-js-Tutorial)
+- [Python-Basics](https://github.com/Manu577228/Python-Basics)
+- [Python-Complete_Course](https://github.com/Manu577228/Python-Complete_Course)
+- [React-Framer-Motion-Crash-Course](https://github.com/Manu577228/React-Framer-Motion-Crash-Course)
+- [React.js-Complete-Practice](https://github.com/Manu577228/React.js-Complete-Practice)
+- [Redux-Tutorial-Project](https://github.com/Manu577228/Redux-Tutorial-Project)
+- [shopledger-legacy-workshop](https://github.com/Manu577228/shopledger-legacy-workshop)
+- [Spring_Framework_Tutorial-1](https://github.com/Manu577228/Spring_Framework_Tutorial-1)
+- [Spring_Framework_Tutorial-2](https://github.com/Manu577228/Spring_Framework_Tutorial-2)
+- [Spring-Boot-RestAPI-Tutorial](https://github.com/Manu577228/Spring-Boot-RestAPI-Tutorial)
+- [Springboot-REST-API-Creation-Practice](https://github.com/Manu577228/Springboot-REST-API-Creation-Practice)
+- [Typescript-course-Part1](https://github.com/Manu577228/Typescript-course-Part1)
+- [Typescript-Course-Part2](https://github.com/Manu577228/Typescript-Course-Part2)
