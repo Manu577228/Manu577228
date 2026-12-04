@@ -1,0 +1,36 @@
+# Save as .github/workflows/live-probe.yml
+# Needs: Settings > Actions > General > Workflow permissions > Read and write.
+name: Live probe
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-probe
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Probe deployed projects
+        run: python .github/probe/probe.py
+
+      - name: Commit refreshed panel
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/history.json assets/live-status.svg
+          git diff --cached --quiet || (git commit -m "chore: refresh live probe" && git push)

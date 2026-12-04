@@ -1,0 +1,17 @@
+{
+  "requests_per_run": 20,
+  "targets": [
+    {
+      "name": "Bharadwaj.ly",
+      "url": "https://REPLACE_ME/PUT-A-REAL-SHORT-CODE-OR-HEALTH-URL-HERE",
+      "expect": [200, 301, 302],
+      "slow_ms": 3000
+    },
+    {
+      "name": "Expense Splitter API",
+      "url": "https://REPLACE_ME/PUT-A-PUBLIC-READ-ENDPOINT-HERE",
+      "expect": [200],
+      "slow_ms": 800
+    }
+  ]
+}

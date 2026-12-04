@@ -302,6 +302,16 @@ The same record as a diff:
 
 ---
 
+## Live Proof
+
+Everything above is a claim. This panel is a measurement. A GitHub Action wakes up every six hours, warms up my deployed projects, sends timed requests to them, and rewrites this image with what it found. I do not edit these numbers. If a project is down or slow right now, you are looking at it.
+
+<p align="center"><img src="assets/live-status.svg" alt="Live reliability panel: success rate, p50 and p95 latency for my deployed projects, refreshed by a GitHub Action" width="900"/></p>
+
+<sub>Free tiers sleep, so each run sends a warm-up request first and excludes it. The checker runs from a GitHub-hosted machine, so its numbers differ from my k6 tests run from India. The code is in <code>.github/probe</code> if you want to read it, or run it on your own projects.</sub>
+
+---
+
 ## Evidence: Built and Broken
 
 Things get built. Then **k6** tries to break them. The numbers below come from **live deployments**, not localhost. Localhost is a lie told by laptops.
