@@ -1,4 +1,16 @@
+<!--
+  Hello, source reader. Most people never open the raw file.
+  You did, which tells me you check the logs, read the diffs and
+  ask "why is this like this?". We would get along.
+  Email subject "RAW-FILE-READER" and I will reply first.
+-->
+
 <div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0b0c18,50:312e81,100:7c3aed&height=190&section=header&text=Manu%20Bharadwaj&fontSize=46&fontColor=e0e7ff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Engineer%20%C2%B7%20LeetCode%20Rank%2041%20%C2%B7%201.9K%2B%20videos&descSize=16&descAlignY=60">
+  <img alt="Manu Bharadwaj banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:e0e7ff,50:a5b4fc,100:c4b5fd&height=190&section=header&text=Manu%20Bharadwaj&fontSize=46&fontColor=1e1b4b&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Engineer%20%C2%B7%20LeetCode%20Rank%2041%20%C2%B7%201.9K%2B%20videos&descSize=16&descAlignY=60">
+</picture>
 
 # Manu Bharadwaj
 
@@ -9,15 +21,18 @@
 
 <br/>
 
-[![Email](https://img.shields.io/badge/Hire_Me-bnmanubharadwaj%40gmail.com-14182a?style=for-the-badge&logo=gmail&logoColor=c4b5fd)](mailto:bnmanubharadwaj@gmail.com)
+[![Email](https://img.shields.io/badge/Hire_Me-bnmanubharadwaj%40gmail.com-14182a?style=for-the-badge&logo=gmail&logoColor=c4b5fd)](mailto:bnmanubharadwaj@gmail.com?subject=Opportunity%20for%20Manu%20Bharadwaj%20(SDE)&body=Hi%20Manu%2C%0A%0ARole%3A%20%0ACompany%3A%20%0ALocation%20%2F%20remote%3A%20%0ATech%20stack%3A%20%0ATimeline%3A%20%0A%0AThanks!)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-14182a?style=for-the-badge&logo=linkedin&logoColor=67e8f9)](https://www.linkedin.com/in/manu-bharadwaj-3507a345)
 [![Portfolio](https://img.shields.io/badge/Portfolio-14182a?style=for-the-badge&logo=vercel&logoColor=f9a8d4)](https://manu-bharadwaj-portfolio.vercel.app)
 [![YouTube](https://img.shields.io/badge/YouTube-14182a?style=for-the-badge&logo=youtube&logoColor=fda4af)](https://www.youtube.com/@code-with-Bharadwaj)
 [![LeetCode](https://img.shields.io/badge/LeetCode-14182a?style=for-the-badge&logo=leetcode&logoColor=fcd34d)](https://leetcode.com/u/mbbn/)
 [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-14182a?style=for-the-badge&logo=geeksforgeeks&logoColor=6ee7b7)](https://www.geeksforgeeks.org/profile/bnmanubharadwaj)
 
+<img src="https://komarev.com/ghpvc/?username=Manu577228&label=RECRUITERS+WHO+SCROLLED+HERE&color=6366f1&style=flat-square" alt="Profile views"/>
+
 <br/>
 
+[Pick Your Path](#pick-your-path) &nbsp;·&nbsp;
 [Recruiter Fast Lane](#recruiter-fast-lane) &nbsp;·&nbsp;
 [Why Me](#why-hire-me-the-formal-argument-with-jokes) &nbsp;·&nbsp;
 [Journey](#the-journey-told-as-a-boss-fight) &nbsp;·&nbsp;
@@ -32,6 +47,73 @@
 
 </div>
 
+> [!NOTE]
+> Hidden feature: press <kbd>Ctrl</kbd> + <kbd>F</kbd> (or <kbd>Cmd</kbd> + <kbd>F</kbd>) and search for **duck**. There is a reward.
+
+---
+
+## Pick Your Path
+
+This page adapts to who is reading it. Choose a class. Each one opens a shorter, sharper version of the pitch.
+
+<details>
+<summary><b>I am a recruiter with 30 seconds</b></summary>
+
+<br/>
+
+- **Looking for:** SDE-1 / SDE-2 / Software Engineer, full-stack or backend, product companies
+- **Proof of problem solving:** LeetCode Best Global Rank **41**, **800+** solved
+- **Proof of shipping:** two live deployments, load-tested with k6, **0%** failures at 200 concurrent users on Expense Splitter
+- **Proof of communication:** **1.9K+** YouTube videos
+- **Next step:** [send the pre-filled email](mailto:bnmanubharadwaj@gmail.com?subject=Opportunity%20for%20Manu%20Bharadwaj%20(SDE)&body=Hi%20Manu%2C%0A%0ARole%3A%20%0ACompany%3A%20%0ATech%20stack%3A%20%0ATimeline%3A%20%0A%0AThanks!). It takes 20 seconds, and the template is already filled in.
+
+</details>
+
+<details>
+<summary><b>I am a hiring manager who cares about engineering quality</b></summary>
+
+<br/>
+
+Read these three things, in this order:
+
+1. [Built and Broken](#built-and-broken) for how I deploy and measure systems, including the numbers that look bad.
+2. [Open Source](#open-source) for 50 LLD problems and 10 HLD problems, public and explained.
+3. [The Journey](#the-journey-told-as-a-boss-fight) for the honest story, including the 2023 to 2025 transition and what I did with it.
+
+Then ask me what happens at 10x load. I have opinions.
+
+</details>
+
+<details>
+<summary><b>I am an engineer reading this out of curiosity</b></summary>
+
+<br/>
+
+Welcome. Quick tour of what might interest you:
+
+- Prefix search with a **Trie** and an **LRU cache** inside a movie app ([Frontend projects](#frontend-projects-with-live-demos))
+- A **k6** script with five profiles and a free-tier warm-up ([Bharadwaj.ly](#built-and-broken))
+- **197 algorithms**, 150 advanced and 47 extreme, with Java and Python implementations ([Open Source](#open-source))
+- A hidden **3D object** further down. Look for the code block that moves.
+
+</details>
+
+<details>
+<summary><b>I am a student who found this through YouTube</b></summary>
+
+<br/>
+
+Hi. Start here:
+
+- [The YouTube channel](https://www.youtube.com/@code-with-Bharadwaj) for DSA, competitive programming and system design in Java, Python and JavaScript
+- [50 LLD problems](https://github.com/Manu577228/50-LLD-Problems-Solved) to practice design interviews
+- [150 core algorithms](https://github.com/Manu577228/CP-Core-Algorithms-150) to go from "I know loops" to "I know why this works"
+
+Star what helps. Ask in the comments when something is unclear.
+
+</details>
+
+---
 
 ## Engineering Project Library
 
@@ -62,11 +144,11 @@
 
 </details>
 
-
 ---
 
 ## Recruiter Fast Lane
 
+> [!TIP]
 > **Short on time? Same. Here is the entire pitch in one table. Everything below is the director's cut.**
 
 | What you need | What you get |
@@ -76,7 +158,7 @@
 | **Problem solving** | LeetCode **Best Global Rank 41**, **800+ problems solved**, mostly in Java |
 | **Stacks** | React, TypeScript, Next.js, Spring Boot, Django, FastAPI, Node.js, PostgreSQL |
 | **System design** | 50 LLD problems and 10 HLD problems, solved **and** explained on YouTube |
-| **Communication** | 3K+ subscribers, 1.9K+ videos. I explain hard things for a living (unpaid, but still) |
+| **Communication** | 3K+ subscribers, 1.9K+ videos.[^1] I explain hard things for a living (unpaid, but still) |
 | **Shipping** | 30 full-stack projects, deployed on live infrastructure, tested with k6 |
 | **Reliability** | 0% failures at 200 concurrent users. Yes, I measured it |
 | **Availability** | Open to offers. Responds to emails faster than CI finishes |
@@ -90,6 +172,12 @@ Checking "works well under load"......... PASS (k6 agrees)
 Checking team fit........................ PASS (will bring opinions about naming conventions)
 Result: OFFER RECOMMENDED. Please escalate to someone with budget approval.
 ```
+
+A formal version of the same conclusion, for the mathematically inclined:
+
+$$
+\text{Offer} \;=\; \lim_{\text{interviews} \to 1} \Big( \text{Rank}_{\text{LeetCode}} = 41 \;+\; \text{Videos} > 1900 \;+\; \text{Failures}_{@200\text{ users}} = 0 \Big)
+$$
 
 ---
 
@@ -125,6 +213,21 @@ public class Manu implements Engineer, Teacher, ReliablyOverPrepared {
         return you.getCulture().isGood() ? Offer.ACCEPTED_ENTHUSIASTICALLY : Offer.NEGOTIATE_POLITELY;
     }
 }
+```
+
+Where I land on the engineer map, drawn as a chart because I could:
+
+```mermaid
+quadrantChart
+    title The engineer map
+    x-axis Narrow specialist --> Broad full-stack range
+    y-axis Builds things quietly --> Builds and teaches loudly
+    quadrant-1 Hire immediately
+    quadrant-2 Professor
+    quadrant-3 Hobbyist
+    quadrant-4 Hired gun
+    Manu: [0.82, 0.93]
+    Average engineer: [0.5, 0.35]
 ```
 
 ---
@@ -181,6 +284,8 @@ I share my work in public: the LLD repo, the HLD repo, 197 algorithms (150 advan
 
 He has been silent through every pull request. Highest possible rating.
 
+**You found the duck. Reward unlocked:** mention the word "duck" in your first email and I will answer with the one engineering opinion I never share in interviews.
+
 ---
 
 ## The Journey, Told as a Boss Fight
@@ -205,7 +310,21 @@ timeline
 | **05** | **The Real Deployment** | Full Stack Engineering Intern at **Fractal Analytics**, Jul to Oct 2025. Asked to design, build and deploy **one** full-stack app end to end. I delivered Expense Splitter: 13 REST endpoints, JWT with RBAC, three cloud services, and a stress test that never blinked. | One app, done properly, is worth more than five done loosely. |
 | **06** | **The Final Boss (You)** | A product team that cares about engineering quality and wants someone who solves hard problems, teaches the people next to them and ships things that stay up. | Looking for you. |
 
+> [!IMPORTANT]
 > **Note to recruiters about "career gaps":** The period between March 2023 and July 2025 was not a gap. It was a deliberate engineering sabbatical spent moving from frontend-heavy to full-stack, building personal projects in Java and Python, grinding LeetCode, and making 1.9K+ videos. Some people do a masters. I did a public, self-directed, very loud one.
+
+The same story as a diff, because green and red lines are the most honest colors in software:
+
+```diff
+- Frontend-heavy engineer, mostly React inside enterprise codebases
++ Full-stack engineer: Spring Boot, Django, Node, PostgreSQL, Docker, JWT, RBAC
+- Solved problems privately
++ Solved 800+ problems and explained them publicly
+- Learned things quietly
++ Published 1.9K+ videos, 50 LLD, 10 HLD and 197 algorithms
+- "It works on my machine"
++ "It works on Render's machine, and here is the p95"
+```
 
 ---
 
@@ -249,6 +368,16 @@ Deployed across **Vercel, Render and Neon**.
 </td>
 </tr>
 </table>
+
+Expense Splitter, same system, two loads. Latency barely moved relative to the traffic increase:
+
+```mermaid
+xychart-beta
+    title "Expense Splitter p95 latency (ms), target 500"
+    x-axis ["Load: 50 users", "Stress: 200 users"]
+    y-axis "p95 latency (ms)" 0 --> 500
+    bar [48, 427]
+```
 
 <details>
 <summary><b>Show me the load tests (recruiters, this is the good part)</b></summary>
@@ -305,9 +434,75 @@ JWT and OTP authentication (**MrAuthy**), an **E-Shop with Stripe payments**, AI
 | **Bharadwaj Dashboard** | React, Vite, Tailwind CSS, Tremor | Responsive dark-themed analytics dashboard with charts and tables |
 | **Vanilla JS Image Editor** | HTML, CSS, JavaScript | Browser-based image editor built without frameworks, fully client-side |
 
+### A 3D object, rendered by GitHub itself
+
+GitHub draws STL files natively. Drag to rotate. It is a tetrahedron, the shape with the fewest faces that still holds a volume. My favorite kind of minimal viable product.
+
+```stl
+solid mvp
+  facet normal 0 0 0
+    outer loop
+      vertex 0 0 0
+      vertex 1 0 0
+      vertex 0 1 0
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0 0 0
+      vertex 1 0 0
+      vertex 0 0 1
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0 0 0
+      vertex 0 1 0
+      vertex 0 0 1
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 1 0 0
+      vertex 0 1 0
+      vertex 0 0 1
+    endloop
+  endfacet
+endsolid mvp
+```
+
 ---
 
 ## Toolkit
+
+```mermaid
+mindmap
+  root((Manu))
+    Frontend
+      React
+      TypeScript
+      Next.js
+      Micro Frontends
+    Backend
+      Spring Boot
+      Django
+      FastAPI
+      Node.js
+    Data
+      PostgreSQL
+      MySQL
+      MS SQL
+      MongoDB
+    Ship it
+      Docker
+      Jenkins
+      AWS EC2
+      k6
+    Core
+      DSA
+      LLD
+      HLD
+```
 
 **Languages**
 &nbsp;![Java](https://img.shields.io/badge/Java-14182a?style=flat-square&logo=openjdk&logoColor=fda4af)
@@ -367,6 +562,7 @@ JWT and OTP authentication (**MrAuthy**), an **E-Shop with Stripe payments**, AI
 ![Copilot](https://img.shields.io/badge/Copilot-14182a?style=flat-square&logo=githubcopilot&logoColor=white)
 ![Pieces](https://img.shields.io/badge/Pieces-14182a?style=flat-square&logoColor=white)
 
+> [!NOTE]
 > **Honesty clause:** Angular lives in my personal projects, not in my professional history. If your stack is Angular-first, I'll ramp up fast. If your stack is React, Spring Boot or Django, I'll be productive before the welcome-swag arrives.
 
 ---
@@ -423,6 +619,12 @@ Design and algorithms, out loud. Every repository below is explained on YouTube,
 [**@code-with-Bharadwaj**](https://www.youtube.com/@code-with-Bharadwaj) is where I explain **DSA, competitive programming, advanced algorithms and system design**, with series in **Java, Python and JavaScript**. That's **3K+ subscribers** and **1.9K+ videos**, and I still can't pick a favorite.
 
 > If I can't explain it simply on camera, I don't understand it yet.
+
+**Latest uploads** (this list updates itself, see the workflow file):
+
+<!-- YOUTUBE-POST-LIST:START -->
+- Latest videos appear here after the first workflow run.
+<!-- YOUTUBE-POST-LIST:END -->
 
 **Why this matters to your team:**
 
@@ -548,27 +750,64 @@ A product team with real engineering standards, hard problems, and a fair offer.
 ## GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Manu577228&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b0c18" height="170" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manu577228&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b0c18" height="170" alt="Top languages"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Manu577228&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b0c18">
+    <img src="https://github-readme-stats.vercel.app/api?username=Manu577228&show_icons=true&hide_border=true" height="170" alt="GitHub stats"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Manu577228&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b0c18">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manu577228&layout=compact&hide_border=true" height="170" alt="Top languages"/>
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Manu577228&theme=tokyonight&hide_border=true&background=0b0c18">
+    <img src="https://streak-stats.demolab.com?user=Manu577228&hide_border=true" alt="Contribution streak"/>
+  </picture>
+</p>
+
+### The contribution snake
+
+It eats my contribution graph once a day. It has never been hungry for a Friday evening push.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Manu577228/Manu577228/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Manu577228/Manu577228/output/github-snake.svg">
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Manu577228/Manu577228/output/github-snake.svg">
+  </picture>
 </p>
 
 ---
 
 ## Contact
 
+> [!IMPORTANT]
 > **Open to Software Engineer, SDE-1 and SDE-2 roles, full-stack or backend, at product companies that care about engineering.**
 
 Send me a problem and I'll send back a solution, a deployment and a load test. If the problem is a bug, I'll also send back a slightly smug commit message.
 
+Prefer a paper trail? [Open a pre-filled issue](https://github.com/Manu577228/Manu577228/issues/new?title=Hello%20Manu&body=Role%3A%20%0ACompany%3A%20%0AStack%3A%20%0AHow%20can%20I%20reach%20you%3A%20) on this repo. It works as a guestbook, and I read every one.
+
 <div align="center">
 
-**[bnmanubharadwaj@gmail.com](mailto:bnmanubharadwaj@gmail.com)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/manu-bharadwaj-3507a345) &nbsp;·&nbsp; [Portfolio](https://manu-bharadwaj-portfolio.vercel.app) &nbsp;·&nbsp; [YouTube](https://www.youtube.com/@code-with-Bharadwaj) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/mbbn/) &nbsp;·&nbsp; [GeeksforGeeks](https://www.geeksforgeeks.org/profile/bnmanubharadwaj)
+**[bnmanubharadwaj@gmail.com](mailto:bnmanubharadwaj@gmail.com?subject=Opportunity%20for%20Manu%20Bharadwaj%20(SDE))** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/manu-bharadwaj-3507a345) &nbsp;·&nbsp; [Portfolio](https://manu-bharadwaj-portfolio.vercel.app) &nbsp;·&nbsp; [YouTube](https://www.youtube.com/@code-with-Bharadwaj) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/mbbn/) &nbsp;·&nbsp; [GeeksforGeeks](https://www.geeksforgeeks.org/profile/bnmanubharadwaj)
 
 <br/>
 
 ### If you've scrolled this far, you're either a recruiter who reads everything or a hiring manager who is already drafting the offer.
 ### Either way: **let's talk.**
 
-<sub>Fine print: Bachelor of Engineering, Visvesvaraya Technological University, 2018. Subscriber and video counts are rounded down on purpose; they change faster than this file does.</sub>
+[Back to top](#manu-bharadwaj)
+
+<sub>Fine print: Bachelor of Engineering, Visvesvaraya Technological University, 2018.</sub>
 
 </div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:0b0c18&height=110&section=footer">
+  <img alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:c4b5fd,100:e0e7ff&height=110&section=footer">
+</picture>
+
+[^1]: Subscriber and video counts are rounded down on purpose; they change faster than this file does.
