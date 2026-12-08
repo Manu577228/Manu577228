@@ -6,5 +6,5 @@
 <circle cx="46" cy="114" r="6" fill="#fbbf24"/><text x="62" y="119" font-size="16" font-weight="700" fill="#c7d2fe">Bharadwaj.ly</text><text x="46" y="150" font-size="12" fill="#fbbf24">not configured: set the url in .github/probe/targets.json</text>
 <rect x="20" y="188" width="860" height="92" rx="10" fill="#11132a" stroke="#312e81"/>
 <circle cx="46" cy="218" r="6" fill="#fbbf24"/><text x="62" y="223" font-size="16" font-weight="700" fill="#c7d2fe">Expense Splitter API</text><text x="46" y="254" font-size="12" fill="#fbbf24">not configured: set the url in .github/probe/targets.json</text>
-<text x="30" y="326" font-size="11" fill="#94a3b8">last run 2026-12-07 08:20 UTC | 20 requests per target after warm-up | measured from a GitHub runner</text>
+<text x="30" y="326" font-size="11" fill="#94a3b8">last run 2026-12-08 02:06 UTC | 20 requests per target after warm-up | measured from a GitHub runner</text>
 </svg>
