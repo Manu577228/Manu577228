@@ -86,7 +86,6 @@ Then ask what happens at 10x load. The subject has opinions.
 - Prefix search with a **Trie** and an **LRU cache** inside a movie app ([Frontend projects](#frontend-projects-with-live-demos))
 - A **k6** script with five profiles and a free-tier warm-up ([Bharadwaj.ly](#evidence-built-and-broken))
 - **197 algorithms**, 150 advanced and 47 extreme, in Java and Python ([Open Source](#open-source))
-- A **3D artifact** further down. Look for the code block you can rotate.
 
 </details>
 
@@ -189,19 +188,7 @@ public class Manu implements Engineer, Teacher, ReliablyOverPrepared {
 }
 ```
 
-```mermaid
-%%{init: {'theme':'dark'}}%%
-quadrantChart
-    title Subject placement
-    x-axis Narrow specialist --> Broad full-stack range
-    y-axis Builds quietly --> Builds and teaches loudly
-    quadrant-1 Hire immediately
-    quadrant-2 Professor
-    quadrant-3 Hobbyist
-    quadrant-4 Hired gun
-    Manu: [0.82, 0.93]
-    Average engineer: [0.5, 0.35]
-```
+<p align="center"><img src="assets/profile-capabilities.svg" alt="Evidence-based engineering strengths: problem solving, system design, shipping and communication" width="900"/></p>
 
 ---
 
@@ -353,6 +340,10 @@ Deployed across **Vercel, Render and Neon**.
 </tr>
 </table>
 
+### Deployment architecture
+
+<p align="center"><img src="assets/deployment-architecture.svg" alt="Animated logical architecture for Expense Splitter and Bharadwaj.ly: browser, Vercel frontend, Render API, Neon PostgreSQL and k6 load testing" width="900"/></p>
+
 Expense Splitter, same system, two loads:
 
 <p align="center"><img src="assets/k6.svg" alt="Animated k6 results: p95 48 ms at 50 users and 427 ms at 200 users, 0% failures" width="900"/></p>
@@ -386,19 +377,7 @@ Live on the Render **free tier**, tested from India, 3 runs, about 9 minutes.
 
 </details>
 
-```mermaid
-%%{init: {'theme':'dark'}}%%
-flowchart LR
-    A[Idea] --> B[Build]
-    B --> C[Deploy on real infra]
-    C --> D[Break it with k6]
-    D --> E{Did it survive?}
-    E -- Yes --> F[Write it down]
-    E -- No --> G[Find the bottleneck]
-    G --> B
-    F --> H[Teach it on YouTube]
-    H --> A
-```
+<p align="center"><img src="assets/delivery-cycle.svg" alt="Animated engineering delivery cycle with k6, documentation, bottleneck diagnosis and retesting" width="900"/></p>
 
 ### Remaining 30 full-stack projects
 
@@ -413,76 +392,11 @@ JWT and OTP authentication (**MrAuthy**), an **E-Shop with Stripe payments**, AI
 | **Bharadwaj Dashboard** | React, Vite, Tailwind CSS, Tremor | Responsive dark-themed analytics dashboard with charts and tables |
 | **Vanilla JS Image Editor** | HTML, CSS, JavaScript | Browser-based image editor built without frameworks, fully client-side |
 
-### Recovered artifact
-
-GitHub renders STL files natively. Drag to rotate. A tetrahedron: the shape with the fewest faces that still holds a volume. A minimum viable product.
-
-```stl
-solid mvp
-  facet normal 0 0 0
-    outer loop
-      vertex 0 0 0
-      vertex 1 0 0
-      vertex 0 1 0
-    endloop
-  endfacet
-  facet normal 0 0 0
-    outer loop
-      vertex 0 0 0
-      vertex 1 0 0
-      vertex 0 0 1
-    endloop
-  endfacet
-  facet normal 0 0 0
-    outer loop
-      vertex 0 0 0
-      vertex 0 1 0
-      vertex 0 0 1
-    endloop
-  endfacet
-  facet normal 0 0 0
-    outer loop
-      vertex 1 0 0
-      vertex 0 1 0
-      vertex 0 0 1
-    endloop
-  endfacet
-endsolid mvp
-```
-
 ---
 
 ## Toolkit
 
-```mermaid
-%%{init: {'theme':'dark'}}%%
-mindmap
-  root((Manu))
-    Frontend
-      React
-      TypeScript
-      Next.js
-      Micro Frontends
-    Backend
-      Spring Boot
-      Django
-      FastAPI
-      Node.js
-    Data
-      PostgreSQL
-      MySQL
-      MS SQL
-      MongoDB
-    Ship it
-      Docker
-      Jenkins
-      AWS EC2
-      k6
-    Core
-      DSA
-      LLD
-      HLD
-```
+<p align="center"><img src="assets/engineering-toolkit.svg" alt="Color-coded full-stack engineering toolkit, grouped by layer" width="900"/></p>
 
 **Languages**
 &nbsp;![Java](https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=fda4af)
@@ -619,23 +533,7 @@ Design and algorithms, out loud. Every repository below is explained on YouTube,
 
 An honest plan, not a promise to "disrupt synergies."
 
-```mermaid
-%%{init: {'theme':'dark'}}%%
-gantt
-    title Onboarding, as projected
-    dateFormat  YYYY-MM-DD
-    axisFormat  Week %W
-    section Days 1-30
-    Read the codebase, docs and past incidents :a1, 2026-01-01, 14d
-    Ship a small, safe, real fix                :a2, after a1, 10d
-    Ask many questions (and write the answers down) :a3, 2026-01-01, 30d
-    section Days 31-60
-    Own a feature end to end                    :b1, 2026-01-31, 30d
-    Add tests where the code is brave           :b2, 2026-01-31, 30d
-    section Days 61-90
-    Improve something nobody asked me to improve :c1, 2026-03-02, 20d
-    Share what I learned with the team          :c2, 2026-03-22, 10d
-```
+<p align="center"><img src="assets/first-90-days.svg" alt="First 90 days: understand, own, improve and share" width="900"/></p>
 
 ---
 
