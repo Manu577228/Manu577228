@@ -624,11 +624,13 @@ A product team with real engineering standards, hard problems, and a fair offer.
 
 ---
 
-## Activity
+## Algorithm Execution Lab
 
-<p align="center">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Manu577228/Manu577228/output/github-snake-dark.svg">
-</p>
+A looping trace of Dijkstra's shortest-path algorithm on a weighted graph. Cyan marks the current vertex, green marks finalized distances, and violet highlights the shortest route.
+
+<p align="center"><img src="assets/algorithm-lab.svg" width="900" alt="Dijkstra trace: A to B to C to D, shortest distance 6; vertices finalized in order A, B, C, D"/></p>
+
+**Complexity:** O((V + E) log V) with an adjacency list and binary heap. [Explore more algorithms](https://github.com/Manu577228/CP-Core-Algorithms-150).
 
 ---
 
